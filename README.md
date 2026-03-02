@@ -1,79 +1,166 @@
-# Hi there, I'm a Robotics Software Engineer!
+```
+██████╗  █████╗ ██████╗ ███████╗██╗  ██╗ █████╗ ███╗   ██╗
+██╔══██╗██╔══██╗██╔══██╗██╔════╝██║  ██║██╔══██╗████╗  ██║
+██║  ██║███████║██████╔╝███████╗███████║███████║██╔██╗ ██║
+██║  ██║██╔══██║██╔══██╗╚════██║██╔══██║██╔══██║██║╚██╗██║
+██████╔╝██║  ██║██║  ██║███████║██║  ██║██║  ██║██║ ╚████║
+╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝
+███╗   ███╗██╗███████╗████████╗ █████╗ ██████╗ ██╗
+████╗ ████║██║██╔════╝╚══██╔══╝██╔══██╗██╔══██╗██║
+██╔████╔██║██║███████╗   ██║   ███████║██████╔╝██║
+██║╚██╔╝██║██║╚════██║   ██║   ██╔══██║██╔══██╗██║
+██║ ╚═╝ ██║██║███████║   ██║   ██║  ██║██║  ██║██║
+╚═╝     ╚═╝╚═╝╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝
+```
+```bash
+darshan@github:~$ whoami
+```
 
-Welcome to my GitHub profile! I'm passionate about building robust, efficient, and intelligent robotic systems. My expertise lies in low-level robotics software development, focusing on performance optimization, real-time systems, and distributed architectures.
+> 🤖 **Darshan Mistari** — Robotics & Machine Learning Developer
+```bash
+darshan@github:~$ cat about.txt
+```
+```
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│   🤖  Building intelligent machines that perceive & act     │
+│   🧠  Deep Learning × Robotics × Autonomous Systems         │
+│   🔬  Bridging simulation to reality                         │
+│   🌐  Open-source contributor & lifelong learner            │
+│   📬  darshan-stack @ GitHub                                 │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
 
-## 🚀 Technical Focus Areas
+---
+```bash
+darshan@github:~$ tree skills/ --color
+```
+```
+skills/
+├── 🦾 robotics/
+│   ├── ROS / ROS2
+│   ├── SLAM & Navigation
+│   ├── Motion Planning
+│   ├── Sensor Fusion (LiDAR, IMU, Camera)
+│   └── Embedded Systems (Arduino, Raspberry Pi)
+│
+├── 🧠 machine_learning/
+│   ├── Deep Learning (CNN, RNN, Transformers)
+│   ├── Reinforcement Learning
+│   ├── Computer Vision (OpenCV, YOLO)
+│   ├── NLP & LLMs
+│   └── Model Deployment (ONNX, TensorRT)
+│
+├── 💻 programming/
+│   ├── Python       [████████████████████] 95%
+│   ├── C++          [████████████████░░░░] 80%
+│   ├── CUDA         [████████████░░░░░░░░] 60%
+│   └── Bash/Shell   [███████████████░░░░░] 75%
+│
+└── 🛠️  tools/
+    ├── PyTorch / TensorFlow / JAX
+    ├── Docker & Kubernetes
+    ├── Git & CI/CD
+    └── Linux / Ubuntu
+```
 
-My work and interests span several critical areas in robotics software engineering:
+---
+```bash
+darshan@github:~$ cat projects.log | grep -i active
+```
+```
+[2024] ── 🤖 Autonomous Navigation Robot
+         └─ ROS2 + SLAM + LiDAR point cloud processing
 
-*   **Robot Operating System (ROS 2):** Deep dives into core components, middleware, and application-level development.
-*   **Real-time Systems:** Ensuring deterministic behavior and low-latency communication for critical robotic tasks.
-*   **Distributed Systems:** Designing and implementing scalable communication architectures for multi-robot deployments.
-*   **Performance Optimization:** Identifying and resolving bottlenecks in CPU, memory, and network usage.
-*   **Embedded Systems:** Developing software for resource-constrained platforms like microcontrollers.
-*   **Middleware Alternatives:** Exploring and evaluating advanced communication protocols like Zenoh and DDS.
+[2024] ── 🦿 Robotic Arm with RL Control
+         └─ PPO agent trained in PyBullet sim → deployed on real arm
 
-## 💡 Tackling High-Impact Robotics Challenges
+[2023] ── 👁️  Real-time Object Detection Pipeline
+         └─ YOLOv8 + TensorRT optimized for edge deployment
 
-I believe that solving complex, real-world problems is the best way to demonstrate advanced technical skills. Here are some challenging issues within the ROS 2 ecosystem and its alternatives that I'm particularly interested in, and how addressing them showcases advanced capabilities:
+[2023] ── 🧭 Multi-Agent Path Planning
+         └─ Graph-based algorithms + neural heuristics
 
-### 1. Optimizing Large Topic Communication in ROS 2
+[ ??? ] ── 🚀 [Next Mission Loading...]
+```
 
-**The Challenge:** ROS 2 struggles with efficiently handling large data topics (e.g., high-resolution camera feeds, 3D lidar point clouds) due to significant performance degradation, increased latency, and CPU bottlenecks, especially in `rclpy` [1].
+---
+```bash
+darshan@github:~$ neofetch
+```
+```
+         .;ldkOOOkdc,.               darshan@github
+      .;d0KXNNNNNNNNXK0d:.           ──────────────
+    .lOXWMMMMMMMMMMMMMMMWXOl.        OS      : Ubuntu 22.04 LTS
+   cONMMMMMMMMMMMMMMMMMMMMMNOc       Shell   : zsh + oh-my-zsh
+  lXMMMMMMMMMMMMMMMMMMMMMMMMMXl      Editor  : VSCode / NeoVim
+  xWMMMMMMMMMMMMMMMMMMMMMMMMMWx      Focus   : Robotics + ML
+  xWMMMMMMMMMMMMMMMMMMMMMMMMMWx      Stack   : ROS2 · PyTorch · C++
+  lXMMMMMMMMMMMMMMMMMMMMMMMMMXl      Coffee  : ████████████ ∞
+   cONMMMMMMMMMMMMMMMMMMMMMNOc       Uptime  : Still going...
+    .lOXWMMMMMMMMMMMMMMMWXOl.
+      .;d0KXNNNNNNNNXK0d:.
+         .;ldkOOOkdc,.
+```
 
-**Demonstrated Skills:**
-*   **Low-level C++/Python Optimization:** Implementing zero-copy communication, optimizing data serialization/deserialization.
-*   **Middleware Tuning:** Advanced configuration of DDS (Data Distribution Service) for high-throughput scenarios.
-*   **System-level Profiling:** Identifying and resolving performance bottlenecks across the entire communication stack.
+---
+```bash
+darshan@github:~$ top --stats
+```
 
-### 2. Enhancing ROS 2 Executor Performance and Real-time Guarantees
+<div align="center">
 
-**The Challenge:** Achieving consistent real-time performance and determinism in ROS 2 can be hampered by executor inefficiencies, slow compilation times, and performance regressions in specific executor implementations [2, 3].
+![Darshan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=darshan-stack&show_icons=true&theme=matrix&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9)
 
-**Demonstrated Skills:**
-*   **Concurrency & Parallelism:** Designing and implementing efficient multi-threaded and asynchronous programming patterns.
-*   **Real-time Operating Systems (RTOS) Concepts:** Applying RTOS principles to ROS 2 scheduling and resource management.
-*   **Advanced Debugging:** Identifying and resolving complex race conditions, deadlocks, and timing issues.
+![GitHub Streak](https://streak-stats.demolab.com?user=darshan-stack&theme=matrix&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41)
 
-### 3. Memory Management in Micro-ROS for Constrained Devices
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=darshan-stack&layout=compact&theme=matrix&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9)
 
-**The Challenge:** Deploying ROS 2 on microcontrollers with `micro-ROS` introduces severe memory and processing constraints. Efficient memory management, message handling, and real-time performance on bare-metal or RTOS-based embedded systems are critical [4, 5].
+</div>
 
-**Demonstrated Skills:**
-*   **Embedded Systems Programming:** Optimizing code for minimal memory footprint and execution speed.
-*   **Resource Management:** Developing strategies for static memory allocation and efficient buffer usage.
-*   **Hardware-Software Co-design:** Understanding and leveraging hardware capabilities for optimal performance on constrained devices.
+---
+```bash
+darshan@github:~$ ping social --verbose
+```
+```
+PING github.com/darshan-stack      ... [✅ 200 OK]
+PING linkedin.com/in/darshanxdevs ... [✅ 200 OK]
+```
 
-### 4. Integrating and Optimizing Alternative Middleware (e.g., Zenoh)
+<div align="center">
 
-**The Challenge:** While Zenoh offers promising performance for distributed and wireless robotics, its integration with ROS 2 (`rmw_zenoh`) still faces limitations, such as handling large messages over bridges and ensuring robust security features [6, 7].
+[![GitHub](https://img.shields.io/badge/GitHub-darshan--stack-00ff41?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/darshan-stack)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-darshanxdevs-00ff41?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/darshanxdevs/)
 
-**Demonstrated Skills:**
-*   **Network Protocol Expertise:** Deep understanding of communication protocols, QoS, and distributed system design.
-*   **Middleware Development:** Adapting and extending communication middleware for specific robotic requirements.
-*   **Security Engineering:** Implementing and evaluating security features in distributed robotics systems, balancing performance and robustness.
+</div>
 
-## 🛠️ My Projects & Contributions
-
-*(This is where you would list your key projects, open-source contributions, or personal robotics endeavors. Consider linking to repositories, demos, or detailed write-ups.)*
-
-*   [Project Name 1](link-to-repo): Brief description of the project and your role.
-*   [Project Name 2](link-to-repo): Highlight the technical challenges you overcame.
-*   [Contribution to Open-Source Project](link-to-pr-or-issue): Describe your contribution and its impact.
-
-## 🌐 Connect with Me
-
-*   [LinkedIn](your-linkedin-profile)
-*   [Personal Website/Blog](your-website-or-blog)
+---
+```bash
+darshan@github:~$ fortune | cowsay
+```
+```
+ ________________________________________________
+/ "The robot is not a human being. It can be    \
+|  used for the benefit of humanity — but only  |
+\ if humans program it with wisdom."            /
+ ------------------------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
+```
+```bash
+darshan@github:~$ █
+```
 
 ---
 
-## References
+<div align="center">
 
-[1] [On-Going Issues with Large Topics · Issue #1289 · ros2/ros2 - GitHub](https://github.com/ros2/ros2/issues/1289)
-[2] [Compilation performance is rather slow · Issue #1949 · ros2/rclcpp - GitHub](https://github.com/ros2/rclcpp/issues/1949)
-[3] [Performance regression in EventsExecutor on jazzy #2799 · ros2/rclcpp - GitHub](https://github.com/ros2/rclcpp/issues/2799)
-[4] [micro-ROS on STM32: Complete How-To Guide for ROS 2 on MCUs](https://thinkrobotics.com/blogs/learn/micro-ros-on-stm32-complete-how-to-guide-for-ros-2-on-mcus?srsltid=AfmBOoqCSEVap_w_5lKr5bBDOcvU0OpMSps2awWeAqw1KvggASEXk-qF)
-[5] [Handling messages memory in micro-ROS](https://micro.ros.org/docs/tutorials/advanced/handling_type_memory/)
-[6] [Zenoh Performance - ROS General - Open Robotics Discourse](https://discourse.openrobotics.org/t/zenoh-performance/30494)
-[7] [Communication Isolation For Multi-Robot Systems Using ROS2 - HAL](https://hal.science/hal-05077809v1/document)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00FF41&background=00000000&center=true&vCenter=true&width=500&lines=Hi+I'm+Darshan+Mistari+🤖;Robotics+%2B+ML+Developer;ROS2+%7C+PyTorch+%7C+C%2B%2B+%7C+Python;Building+Intelligent+Machines;Let's+build+the+future+together!)
+
+![Profile Views](https://komarev.com/ghpvc/?username=darshan-stack&color=00ff41&style=flat-square&label=PROFILE+VIEWS)
+
+</div>
