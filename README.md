@@ -1,166 +1,60 @@
-```
-██████╗  █████╗ ██████╗ ███████╗██╗  ██╗ █████╗ ███╗   ██╗
-██╔══██╗██╔══██╗██╔══██╗██╔════╝██║  ██║██╔══██╗████╗  ██║
-██║  ██║███████║██████╔╝███████╗███████║███████║██╔██╗ ██║
-██║  ██║██╔══██║██╔══██╗╚════██║██╔══██║██╔══██║██║╚██╗██║
-██████╔╝██║  ██║██║  ██║███████║██║  ██║██║  ██║██║ ╚████║
-╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝
-███╗   ███╗██╗███████╗████████╗ █████╗ ██████╗ ██╗
-████╗ ████║██║██╔════╝╚══██╔══╝██╔══██╗██╔══██╗██║
-██╔████╔██║██║███████╗   ██║   ███████║██████╔╝██║
-██║╚██╔╝██║██║╚════██║   ██║   ██╔══██║██╔══██╗██║
-██║ ╚═╝ ██║██║███████║   ██║   ██║  ██║██║  ██║██║
-╚═╝     ╚═╝╚═╝╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝
-```
-```bash
-darshan@github:~$ whoami
-```
+# Darshan Mistari
 
-> 🤖 **Darshan Mistari** — Robotics & Machine Learning Developer
-```bash
-darshan@github:~$ cat about.txt
-```
-```
-┌──────────────────────────────────────────────────────────────┐
-│                                                              │
-│   🤖  Building intelligent machines that perceive & act     │
-│   🧠  Deep Learning × Robotics × Autonomous Systems         │
-│   🔬  Bridging simulation to reality                         │
-│   🌐  Open-source contributor & lifelong learner            │
-│   📬  darshan-stack @ GitHub                                 │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
+**Robotics Software Engineer** · ROS 2 · Simulation · Developer Tooling
+
+I build software that makes robotics systems easier to develop, debug, and deploy.  
+Currently focused on ROS 2 developer tooling and autonomous system development.
 
 ---
-```bash
-darshan@github:~$ tree skills/ --color
-```
-```
-skills/
-├── 🦾 robotics/
-│   ├── ROS / ROS2
-│   ├── SLAM & Navigation
-│   ├── Motion Planning
-│   ├── Sensor Fusion (LiDAR, IMU, Camera)
-│   └── Embedded Systems (Arduino, Raspberry Pi)
-│
-├── 🧠 machine_learning/
-│   ├── Deep Learning (CNN, RNN, Transformers)
-│   ├── Reinforcement Learning
-│   ├── Computer Vision (OpenCV, YOLO)
-│   ├── NLP & LLMs
-│   └── Model Deployment (ONNX, TensorRT)
-│
-├── 💻 programming/
-│   ├── Python       [████████████████████] 95%
-│   ├── C++          [████████████████░░░░] 80%
-│   ├── CUDA         [████████████░░░░░░░░] 60%
-│   └── Bash/Shell   [███████████████░░░░░] 75%
-│
-└── 🛠️  tools/
-    ├── PyTorch / TensorFlow / JAX
-    ├── Docker & Kubernetes
-    ├── Git & CI/CD
-    └── Linux / Ubuntu
-```
+
+## Tools I've Built
+
+###  [ROS 2 Triager](https://github.com/darshan-stack/ros2-triager)
+Real-time runtime diagnostics CLI for live ROS 2 systems.  
+Detects dead topics, QoS mismatches, and TF tree failures — with actionable fix suggestions.  
+Supports CI/CD integration via JSON output with severity-based exit codes.
+
+###  [ROS 2 Watch](https://github.com/darshan-stack/ros2_watch)
+Health and debug CLI for ROS 2 systems.  
+Monitors nodes and topics (CPU, RAM, Hz, QoS), detects zombie nodes, traces latency, and flags TF tree issues.  
+Includes AI-powered anomaly detection on topic frequency patterns.
+
+###  ROS 2 CLI Agent *(in development)*
+Terminal-native debugging agent replacing scattered `ros2` commands with a unified inspection and RCA workflow.  
+Generates Fishbone/DFMEA-style root cause reports from ROS 2 logs with inline fix suggestions.
 
 ---
-```bash
-darshan@github:~$ cat projects.log | grep -i active
-```
-```
-[2024] ── 🤖 Autonomous Navigation Robot
-         └─ ROS2 + SLAM + LiDAR point cloud processing
 
-[2024] ── 🦿 Robotic Arm with RL Control
-         └─ PPO agent trained in PyBullet sim → deployed on real arm
+## Background
 
-[2023] ── 👁️  Real-time Object Detection Pipeline
-         └─ YOLOv8 + TensorRT optimized for edge deployment
-
-[2023] ── 🧭 Multi-Agent Path Planning
-         └─ Graph-based algorithms + neural heuristics
-
-[ ??? ] ── 🚀 [Next Mission Loading...]
-```
+- Robotics Engineering student @ Ajeenkya D Y Patil School of Engineering, Pune (2023–2027)
+- Built ROS 2 autonomy stacks for quadruped rovers and quadrotors — **Smart India Hackathon 2025, Top 5 Nationwide**
+- Autonomous drone navigation & swarm simulation — **eYantra, IIT Bombay 2024**
+- Winner of 2 national hackathons · Finalist in 13 national-level competitions
 
 ---
-```bash
-darshan@github:~$ neofetch
+
+## Stack
+
 ```
-```
-         .;ldkOOOkdc,.               darshan@github
-      .;d0KXNNNNNNNNXK0d:.           ──────────────
-    .lOXWMMMMMMMMMMMMMMMWXOl.        OS      : Ubuntu 22.04 LTS
-   cONMMMMMMMMMMMMMMMMMMMMMNOc       Shell   : zsh + oh-my-zsh
-  lXMMMMMMMMMMMMMMMMMMMMMMMMMXl      Editor  : VSCode / NeoVim
-  xWMMMMMMMMMMMMMMMMMMMMMMMMMWx      Focus   : Robotics + ML
-  xWMMMMMMMMMMMMMMMMMMMMMMMMMWx      Stack   : ROS2 · PyTorch · C++
-  lXMMMMMMMMMMMMMMMMMMMMMMMMMXl      Coffee  : ████████████ ∞
-   cONMMMMMMMMMMMMMMMMMMMMMNOc       Uptime  : Still going...
-    .lOXWMMMMMMMMMMMMMMMWXOl.
-      .;d0KXNNNNNNNNXK0d:.
-         .;ldkOOOkdc,.
-```
-
----
-```bash
-darshan@github:~$ top --stats
-```
-
-<div align="center">
-
-![Darshan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=darshan-stack&show_icons=true&theme=matrix&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=darshan-stack&theme=matrix&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=darshan-stack&layout=compact&theme=matrix&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9)
-
-</div>
-
----
-```bash
-darshan@github:~$ ping social --verbose
-```
-```
-PING github.com/darshan-stack      ... [✅ 200 OK]
-PING linkedin.com/in/darshanxdevs ... [✅ 200 OK]
-```
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-darshan--stack-00ff41?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/darshan-stack)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-darshanxdevs-00ff41?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/darshanxdevs/)
-
-</div>
-
----
-```bash
-darshan@github:~$ fortune | cowsay
-```
-```
- ________________________________________________
-/ "The robot is not a human being. It can be    \
-|  used for the benefit of humanity — but only  |
-\ if humans program it with wisdom."            /
- ------------------------------------------------
-        \   ^__^
-         \  (oo)\_______
-            (__)\       )\/\
-                ||----w |
-                ||     ||
-```
-```bash
-darshan@github:~$ █
+Languages     Python · C/C++
+Robotics      ROS 2 · ROS (MAVROS) · TF2 · DDS/QoS · MAVROS
+Simulation    Gazebo · NVIDIA Isaac Sim
+Systems       Linux · Git · Docker
+Concepts      Sensor fusion (LiDAR · Camera · IMU) · SLAM · Path planning
+              Root Cause Analysis · Regression testing · CI/CD
 ```
 
 ---
 
-<div align="center">
+## What I'm Working On
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00FF41&background=00000000&center=true&vCenter=true&width=500&lines=Hi+I'm+Darshan+Mistari+🤖;Robotics+%2B+ML+Developer;ROS2+%7C+PyTorch+%7C+C%2B%2B+%7C+Python;Building+Intelligent+Machines;Let's+build+the+future+together!)
+- Finishing the **ROS 2 CLI Agent** — unified RCA and inspection tool for robotics developers
+- Deepening hardware knowledge — UART, CAN, embedded integration with ROS 2
+- Exploring nav2 tuning and real-world deployment workflows
 
-![Profile Views](https://komarev.com/ghpvc/?username=darshan-stack&color=00ff41&style=flat-square&label=PROFILE+VIEWS)
+---
 
-</div>
+## Connect
+
+[LinkedIn](https://linkedin.com/in/darshanxdevs/) · [Portfolio](https://eyeofgod-two.vercel.app/) · darshanmistari14@gmail.com
