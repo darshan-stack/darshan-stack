@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/profile-banner.svg" alt="Darshan Mistari — Robotics and Edge AI Developer" width="100%" />
+
 # Darshan Mistari
 
 ### Robotics & Edge AI Developer
@@ -25,6 +27,10 @@ I enjoy working on the engineering details behind dependable systems: runtime ob
 
 **Currently focused on:** ROS 2 developer tools, autonomous systems, and model optimization and validation for edge deployment.
 
+<p align="center">
+  <img src="assets/engineering-focus.svg" alt="Engineering focus: ROS 2 observability and edge AI model validation" width="100%" />
+</p>
+
 ## Featured Projects
 
 ### [Quantization Calibration Audit (QCA)](https://github.com/darshan-stack/Quantization-Calibration-Audit)
@@ -38,6 +44,8 @@ An evidence-first toolkit for auditing **ONNX post-training quantization (PTQ)**
 - CLI, JSON/HTML reports, API, and a React-based web laboratory.
 
 **Stack:** Python · ONNX · ONNX Runtime · FastAPI · React · pytest · Ruff · mypy
+
+![QCA quantization pipeline](https://raw.githubusercontent.com/darshan-stack/Quantization-Calibration-Audit/main/docs/assets/pipeline-3d.svg)
 
 ### [ROS 2 Triager](https://github.com/darshan-stack/ros2-triager)
 
@@ -69,6 +77,12 @@ A robotics simulation and autonomy project exploring lunar-rover navigation and 
 
 ## Technical Toolkit
 
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,cpp,pytorch,tensorflow,opencv,ros,arduino,linux,docker,fastapi,react,nextjs,postgres,git,githubactions&perline=8" alt="Python, C++, PyTorch, TensorFlow, OpenCV, ROS, Arduino, Linux, Docker, FastAPI, React, Next.js, PostgreSQL, Git, GitHub Actions" />
+  </a>
+</p>
+
 | Area | Technologies |
 |---|---|
 | **Languages** | Python · C++ · C · JavaScript / TypeScript |
@@ -76,6 +90,15 @@ A robotics simulation and autonomy project exploring lunar-rover navigation and 
 | **ML & Edge AI** | PyTorch · TensorFlow · ONNX · ONNX Runtime · Computer Vision · Post-Training Quantization |
 | **Backend & Web** | FastAPI · React · Next.js · PostgreSQL |
 | **Engineering** | Linux · Docker · Git · GitHub Actions · CI/CD · Testing · Profiling |
+
+## GitHub Snapshot
+
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=darshan-stack&show_icons=true&hide_border=true&theme=transparent" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=darshan-stack&layout=compact&hide_border=true&theme=transparent" alt="Most-used programming languages across public repositories" />
+</p>
+
+<sub>Live cards provided by <a href="https://github.com/stats-organization/github-stats-extended">GitHub Stats Extended</a>; values reflect public GitHub activity and repository language detection.</sub>
 
 ## Highlights
 
