@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Darshan Mistari — Robotics and Edge AI Developer</title>
+  <desc id="desc">A dark technical banner with a rover, connected sensors, and an AI compute chip.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset=".55" stop-color="#101a35"/><stop offset="1" stop-color="#17152f"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bb4d0" stroke-opacity=".09" stroke-width="1"/></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+  <rect width="1200" height="320" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="26" fill="url(#grid)"/>
+  <circle cx="920" cy="150" r="145" fill="#2563eb" opacity=".18" filter="url(#soft)"/>
+  <circle cx="1060" cy="70" r="95" fill="#8b5cf6" opacity=".13" filter="url(#soft)"/>
+  <path d="M0 270 C220 220 340 325 540 260 S900 230 1200 275" fill="none" stroke="url(#glow)" stroke-opacity=".24" stroke-width="2"/>
+  <g transform="translate(70 72)">
+    <rect x="0" y="0" width="7" height="146" rx="3.5" fill="url(#glow)"/>
+    <text x="30" y="28" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="4" fill="#93c5fd">ENGINEERING PORTFOLIO</text>
+    <text x="28" y="88" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="48" fill="#f8fafc">DARSHAN MISTARI</text>
+    <text x="30" y="126" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#cbd5e1">Robotics  /  Edge AI  /  Developer Tooling</text>
+    <g transform="translate(30 160)" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">
+      <rect width="110" height="28" rx="14" fill="#0e7490" fill-opacity=".28" stroke="#22d3ee" stroke-opacity=".65"/>
+      <text x="55" y="18" fill="#a5f3fc" text-anchor="middle">ROS 2</text>
+      <rect x="122" width="132" height="28" rx="14" fill="#4338ca" fill-opacity=".24" stroke="#818cf8" stroke-opacity=".65"/>
+      <text x="188" y="18" fill="#c7d2fe" text-anchor="middle">ML SYSTEMS</text>
+      <rect x="266" width="146" height="28" rx="14" fill="#6d28d9" fill-opacity=".22" stroke="#a78bfa" stroke-opacity=".65"/>
+      <text x="339" y="18" fill="#ddd6fe" text-anchor="middle">ONNX RUNTIME</text>
+    </g>
+  </g>
+  <g transform="translate(770 40)" stroke-linecap="round" stroke-linejoin="round">
+    <g opacity=".75" fill="none" stroke="#67e8f9" stroke-width="2">
+      <path d="M58 52 L142 92 L218 40 M142 92 L225 155 L300 92 M142 92 L102 190 L225 155"/>
+      <circle cx="58" cy="52" r="6" fill="#67e8f9"/><circle cx="218" cy="40" r="6" fill="#67e8f9"/><circle cx="300" cy="92" r="6" fill="#67e8f9"/><circle cx="102" cy="190" r="6" fill="#67e8f9"/>
+    </g>
+    <g transform="translate(180 92)">
+      <rect x="0" y="0" width="102" height="102" rx="16" fill="#111c38" stroke="url(#glow)" stroke-width="2.5"/>
+      <rect x="22" y="22" width="58" height="58" rx="9" fill="#172b4d" stroke="#818cf8" stroke-width="1.5"/>
+      <path d="M34 43h34M34 53h34M34 63h22" stroke="#a5f3fc" stroke-width="3"/>
+      <g stroke="#93c5fd" stroke-width="2"><path d="M14 -8v8M34 -8v8M54 -8v8M74 -8v8M14 102v8M34 102v8M54 102v8M74 102v8M-8 18h8M-8 42h8M-8 66h8M-8 86h8M102 18h8M102 42h8M102 66h8M102 86h8"/></g>
+    </g>
+    <g transform="translate(8 158)" stroke="#c4b5fd" fill="none" stroke-width="3">
+      <path d="M25 35h110l22 21H12z" fill="#27365b" stroke="#a5b4fc"/>
+      <path d="M45 35l8-27h45l14 27" fill="#1e2b4e"/>
+      <circle cx="40" cy="62" r="16" fill="#0b1225"/><circle cx="122" cy="62" r="16" fill="#0b1225"/>
+      <circle cx="40" cy="62" r="6" fill="#67e8f9" stroke="none"/><circle cx="122" cy="62" r="6" fill="#67e8f9" stroke="none"/>
+      <path d="M76 8V-8l22-14" stroke="#67e8f9"/>
+      <circle cx="101" cy="-24" r="7" fill="#67e8f9" stroke="none"/>
+    </g>
+    <path d="M0 222h380" stroke="url(#glow)" stroke-width="2" opacity=".55"/>
+    <g fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2">
+      <text x="2" y="245">SENSING</text><text x="160" y="245">COMPUTE</text><text x="310" y="245">DEPLOYMENT</text>
+    </g>
+  </g>
+</svg>
