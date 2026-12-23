@@ -1,124 +1,97 @@
-<div align="center">
-
-<img src="assets/profile-banner.svg" alt="Darshan Mistari — Robotics and Edge AI Developer" width="100%" />
-
-# Darshan Mistari
-
-### Robotics & Edge AI Developer
-**ROS 2 · ML Systems · ONNX Runtime · Developer Tooling**
-
-I build practical tools that make robotics systems easier to debug and machine-learning models safer to deploy. My work spans live ROS 2 diagnostics, autonomous robotics, and evidence-driven model quantization and evaluation.
-
-<p>
-  <a href="https://portfolio-v3-ecru-seven.vercel.app">Portfolio</a> ·
-  <a href="https://linkedin.com/in/darshanxdevs/">LinkedIn</a> ·
-  <a href="mailto:darshanmistari14@gmail.com">Email</a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Darshan%20Mistari&fontSize=48&fontColor=ffffff&desc=Computer%20Vision%20%7C%20Robotics%20%7C%20ML%20Systems&descSize=20&descAlignY=65" width="100%" alt="Darshan Mistari, computer vision, robotics and ML systems" />
 </p>
 
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=INT8+quantization+and+calibration;ONNX+Runtime+profiling+in+C%2B%2B+and+Python;Measure+first%2C+then+claim" alt="INT8 quantization, ONNX Runtime profiling, measure first" />
+</p>
 
----
+<p align="center">
+  <a href="https://linkedin.com/in/darshanxdevs"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://eye-of-god-1405.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:darshanmistari14@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ## About
 
-I'm an engineering student at **Ajeenkya D Y Patil School of Engineering, Pune** (2023–2027), focused on building reliable software at the intersection of robotics, edge AI, and ML infrastructure.
+Robotics engineering student in Pune, graduating in 2027. I work on making deep learning models run well on limited hardware, and I check the numbers before believing them.
 
-I enjoy working on the engineering details behind dependable systems: runtime observability, reproducible evaluation, performance profiling, regression checks, and tools that turn complex workflows into something developers can actually use.
+**Open to:** ML inference, edge AI and computer vision internships.
 
-**Currently focused on:** ROS 2 developer tools, autonomous systems, and model optimization and validation for edge deployment.
+## What I work on
 
-<p align="center">
-  <img src="assets/engineering-focus.svg" alt="Engineering focus: ROS 2 observability and edge AI model validation" width="100%" />
-</p>
+| Area | Experience and tools |
+| --- | --- |
+| **Computer vision** | MobileNetV2, YOLOv8, OpenCV, perception pipelines |
+| **Machine learning** | PyTorch, ONNX Runtime, INT8 quantization, calibration, evaluation |
+| **Robotics** | ROS 2, SLAM, LiDAR-camera-IMU fusion, Gazebo, Isaac Sim |
+| **DevOps** | Docker, GitHub Actions CI, CMake, pytest, GoogleTest |
+| **Backend** | Python, C++, SQL, REST APIs (next: an inference API for ONNX models) |
 
-## Featured Projects
+## Featured projects
 
-### [Quantization Calibration Audit (QCA)](https://github.com/darshan-stack/Quantization-Calibration-Audit)
-[![QCA CI](https://github.com/darshan-stack/Quantization-Calibration-Audit/actions/workflows/ci.yml/badge.svg)](https://github.com/darshan-stack/Quantization-Calibration-Audit/actions/workflows/ci.yml)
+### [ORTrace Bench](https://github.com/darshan-stack/ORTrace-bench)
+`C++20` `Python` `CMake` `ONNX Runtime`
 
-An evidence-first toolkit for auditing **ONNX post-training quantization (PTQ)**. It evaluates FP32 and INT8 models on paired samples and produces reproducible reports and regression decisions.
+- Benchmarking CLI with pinned-thread p50/p95/p99 latency and a variance-aware diff tool
+- Per-node SQNR, cosine and MSE diagnostics across 63 MobileNetV2 nodes
+- 30 GoogleTest tests with GitHub Actions CI
 
-- Dataset and calibration validation, deterministic evaluation, and model/runtime profiling.
-- Accuracy analysis, confidence intervals, paired statistical checks, and configurable quality gates.
-- YOLO-style detection evaluation, including per-class and object-size quality slices.
-- CLI, JSON/HTML reports, API, and a React-based web laboratory.
+> **Finding:** on a Celeron N4020, INT8 was **15.6% slower** than FP32 (median of 5 pinned runs). The result depends on hardware.
 
-**Stack:** Python · ONNX · ONNX Runtime · FastAPI · React · pytest · Ruff · mypy
+### [Quantization Calibration Audit](https://github.com/darshan-stack/Quantization-Calibration-Audit)
+`Python` `PyTorch` `ONNX` `ONNX Runtime`
 
-![QCA quantization pipeline](https://raw.githubusercontent.com/darshan-stack/Quantization-Calibration-Audit/main/docs/assets/pipeline-3d.svg)
+- Compares FP32 and INT8 on identical samples (MinMax, Entropy, Percentile)
+- Wilson intervals, McNemar tests and accuracy/latency regression gates
+- Validation-only quantization search to prevent test-set leakage
 
-### [ROS 2 Triager](https://github.com/darshan-stack/ros2-triager)
+## How I audit a model
 
-A runtime diagnostics CLI for inspecting a live ROS 2 graph and finding problems that static checks can miss.
+```mermaid
+flowchart LR
+    A[FP32 model] --> B[Export to ONNX]
+    B --> C[Calibrate and quantize]
+    C --> D{Same samples}
+    D --> E[Accuracy and statistics]
+    D --> F[p50 / p95 / p99 latency]
+    E --> G{Passes gates?}
+    F --> G
+    G -- Yes --> H[Ship]
+    G -- No --> I[Inspect layers] --> C
+```
 
-- Detects dead or disconnected topics, QoS incompatibilities, TF tree issues, and unexpected nodes.
-- Checks topic rates, latency, DDS configuration, and graph changes against saved snapshots.
-- Provides severity-ranked findings, actionable suggestions, and JSON output for CI pipelines.
+## Toolbox
 
-**Stack:** Python · ROS 2 · rclpy · DDS · CLI tooling
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-### [ros2_watch](https://github.com/darshan-stack/ros2_watch)
+**ML and inference**<br>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-A unified health and debugging workflow for ROS 2 systems—bringing node, topic, resource, QoS, and timing signals into one tool.
+**Systems and tools**<br>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Gazebo](https://img.shields.io/badge/Gazebo-F58113?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
-- Live node and topic monitoring with CPU/RAM usage, publish rates, and QoS details.
-- End-to-end topic latency tracing and behavioral comparisons between MCAP recordings.
-- Statistical and Isolation Forest-based anomaly detection, plus a live browser dashboard.
-
-**Stack:** Python · ROS 2 · FastAPI · WebSockets · MCAP
-
-### [Lunar Rover Autonomy Prototype](https://github.com/darshan-stack/Lunar)
-
-A robotics simulation and autonomy project exploring lunar-rover navigation and perception workflows, including ROS 2-oriented mapping, navigation, and multi-sensor system design.
-
-**Stack:** Python · ROS 2 · Robotics Simulation · SLAM · Navigation
-
----
-
-## Technical Toolkit
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cpp,pytorch,tensorflow,opencv,ros,arduino,linux,docker,fastapi,react,nextjs,postgres,git,githubactions&perline=8" alt="Python, C++, PyTorch, TensorFlow, OpenCV, ROS, Arduino, Linux, Docker, FastAPI, React, Next.js, PostgreSQL, Git, GitHub Actions" />
-  </a>
-</p>
-
-| Area | Technologies |
-|---|---|
-| **Languages** | Python · C++ · C · JavaScript / TypeScript |
-| **Robotics** | ROS 2 · Nav2 · TF2 · Gazebo · NVIDIA Isaac Sim · SLAM |
-| **ML & Edge AI** | PyTorch · TensorFlow · ONNX · ONNX Runtime · Computer Vision · Post-Training Quantization |
-| **Backend & Web** | FastAPI · React · Next.js · PostgreSQL |
-| **Engineering** | Linux · Docker · Git · GitHub Actions · CI/CD · Testing · Profiling |
-
-## GitHub Snapshot
+## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=darshan-stack&show_icons=true&hide_border=true&theme=transparent" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=darshan-stack&layout=compact&hide_border=true&theme=transparent" alt="Most-used programming languages across public repositories" />
+  <img src="https://streak-stats.demolab.com?user=darshan-stack&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
-<sub>Live cards provided by <a href="https://github.com/stats-organization/github-stats-extended">GitHub Stats Extended</a>; values reflect public GitHub activity and repository language detection.</sub>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=darshan-stack&theme=github-compact&hide_border=true" width="100%" alt="GitHub activity graph" />
+</p>
 
-## Highlights
-
-- **Smart India Hackathon 2025:** Top 5 nationwide.
-- **e-Yantra, IIT Bombay 2024:** Worked on autonomous drone navigation and swarm simulation.
-- **Hackathons:** Winner at 2 national hackathons; finalist in 13 national-level competitions.
-- **Education:** Engineering student at Ajeenkya D Y Patil School of Engineering, Pune (2023–2027).
-
-## What I'm Looking For
-
-I'm interested in **robotics software, edge AI, ML systems, and robotics MLOps** opportunities where I can contribute to real engineering problems, learn from strong teams, and build dependable products.
-
-## Let's Connect
-
-I'm happy to discuss robotics, model optimization, developer tooling, or open-source engineering.
-
-- **Portfolio:** https://portfolio-v3-ecru-seven.vercel.app
-- **LinkedIn:** https://linkedin.com/in/darshanxdevs/
-- **Email:** darshanmistari14@gmail.com
-
----
-
-<sub>Building, testing, measuring, and improving—one system at a time.</sub>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="" />
+</p>
