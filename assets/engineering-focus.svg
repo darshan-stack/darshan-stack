@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering focus areas</title>
+  <desc id="desc">Two engineering tracks: ROS 2 observability and edge AI model validation, connected through measurable quality and deployment.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#171c35"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1118" height="298" rx="22" fill="url(#panel)" stroke="#64748b" stroke-opacity=".35"/>
+  <text x="36" y="42" fill="#e2e8f0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2">ENGINEERING FOCUS</text>
+  <text x="1084" y="42" text-anchor="end" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="12">BUILD  /  OBSERVE  /  VALIDATE  /  IMPROVE</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(34 72)">
+      <rect width="508" height="176" rx="16" fill="#0f2635" stroke="#22d3ee" stroke-opacity=".58"/>
+      <rect width="7" height="176" rx="3.5" fill="#22d3ee"/>
+      <text x="28" y="36" fill="#67e8f9" font-size="13" font-weight="700" letter-spacing="2">ROBOTICS SYSTEMS</text>
+      <text x="28" y="72" fill="#f8fafc" font-size="22" font-weight="700">ROS 2 observability</text>
+      <text x="28" y="102" fill="#cbd5e1" font-size="14">Live graph inspection · QoS · TF health</text>
+      <text x="28" y="126" fill="#cbd5e1" font-size="14">Topic rates · latency · diagnostics</text>
+      <g transform="translate(385 45)" fill="none" stroke="#67e8f9" stroke-width="2">
+        <circle cx="42" cy="25" r="12"/><circle cx="10" cy="75" r="9"/><circle cx="76" cy="75" r="9"/>
+        <path d="M35 36L16 66M49 36L70 66M19 75H67M42 13V-2"/>
+        <circle cx="42" cy="-8" r="5" fill="#67e8f9" stroke="none"/>
+      </g>
+    </g>
+    <g transform="translate(578 72)">
+      <rect width="508" height="176" rx="16" fill="#1c1938" stroke="#a78bfa" stroke-opacity=".65"/>
+      <rect width="7" height="176" rx="3.5" fill="#a78bfa"/>
+      <text x="28" y="36" fill="#c4b5fd" font-size="13" font-weight="700" letter-spacing="2">EDGE AI / ML SYSTEMS</text>
+      <text x="28" y="72" fill="#f8fafc" font-size="22" font-weight="700">Model validation</text>
+      <text x="28" y="102" fill="#cbd5e1" font-size="14">FP32 vs INT8 · paired evaluation</text>
+      <text x="28" y="126" fill="#cbd5e1" font-size="14">Calibration · profiling · regression gates</text>
+      <g transform="translate(390 43)" fill="none" stroke="#c4b5fd" stroke-width="2">
+        <rect x="8" y="8" width="70" height="70" rx="12"/>
+        <rect x="24" y="24" width="38" height="38" rx="6"/>
+        <path d="M32 36h22M32 44h22M32 52h14M43 -2v10M58 -2v10M73 -2v10M43 78v10M58 78v10M73 78v10M-2 28h10M-2 45h10M-2 62h10M78 28h10M78 45h10M78 62h10"/>
+      </g>
+    </g>
+    <path d="M542 160h36" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M565 152l9 8-9 8" fill="none" stroke="#a5b4fc" stroke-width="2"/>
+  </g>
+  <text x="560" y="279" text-anchor="middle" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.5">REPRODUCIBLE RESULTS  ·  ACTIONABLE DIAGNOSTICS  ·  DEPLOYMENT CONFIDENCE</text>
+</svg>
