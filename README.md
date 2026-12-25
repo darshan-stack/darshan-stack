@@ -1,20 +1,24 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Darshan%20Mistari&fontSize=48&fontColor=ffffff&desc=Computer%20Vision%20%7C%20Robotics%20%7C%20ML%20Systems&descSize=20&descAlignY=65" width="100%" alt="Darshan Mistari, computer vision, robotics and ML systems" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Darshan Mistari — Robotics, Edge AI and developer tooling" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=INT8+quantization+and+calibration;ONNX+Runtime+profiling+in+C%2B%2B+and+Python;Measure+first%2C+then+claim" alt="INT8 quantization, ONNX Runtime profiling, measure first" />
+  <strong>INT8 quantization and calibration · ONNX Runtime profiling · Measure first, then claim</strong>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/darshanxdevs"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://eye-of-god-1405.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/darshanxdevs/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://portfolio-v3-ecru-seven.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:darshanmistari14@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ## About
 
 Robotics engineering student in Pune, graduating in 2027. I work on making deep learning models run well on limited hardware, and I check the numbers before believing them.
+
+<p align="center">
+  <img src="./assets/engineering-focus.svg" width="100%" alt="Engineering focus: ROS 2 observability and edge AI model validation" />
+</p>
 
 **Open to:** ML inference, edge AI and computer vision internships.
 
@@ -84,14 +88,8 @@ flowchart LR
 
 ## GitHub activity
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=darshan-stack&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
-</p>
+GitHub's native contribution calendar is the most reliable source for my activity history. View my [contribution graph](https://github.com/darshan-stack?tab=overview), [public repositories](https://github.com/darshan-stack?tab=repositories), and [recent commits](https://github.com/darshan-stack?tab=overview).
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=darshan-stack&theme=github-compact&hide_border=true" width="100%" alt="GitHub activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="" />
+  <sub>Build carefully. Measure honestly. Improve continuously.</sub>
 </p>
