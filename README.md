@@ -50,6 +50,10 @@ Robotics engineering student in Pune, graduating in 2027. I work on making deep 
 - Wilson intervals, McNemar tests and accuracy/latency regression gates
 - Validation-only quantization search to prevent test-set leakage
 
+<p align="center">
+  <img src="./assets/qca-pipeline.svg" width="100%" alt="QCA pipeline: model intake, dataset audit, calibration, static quantization, paired evaluation, quality gates and reports" />
+</p>
+
 ## How I audit a model
 
 ```mermaid
