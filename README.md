@@ -37,6 +37,12 @@ A toolkit for auditing model quantization with paired evaluation, calibration st
 **[ORTrace Bench](https://github.com/darshan-stack/ORTrace-bench)**  
 A benchmarking toolkit for ONNX Runtime inference, latency analysis and per-node model diagnostics.
 
+**[ContainerFlow — CI/CD Pipeline](https://github.com/darshan-stack/CI-CD-Pipeline-for-a-Containerized-App)**  
+A container delivery pipeline featuring automated tests, image vulnerability scanning, SBOM generation, Kubernetes deployment, observability and rollback workflows.
+
+**[Serverless S3 Security Checker](https://github.com/darshan-stack/Serverless-S3-Security-Checker-)**  
+A Terraform-provisioned AWS security auditor using Lambda, EventBridge and SNS to detect risky S3 bucket configurations.
+
 **[LunaBot](https://github.com/darshan-stack/Lunar)**  
 An autonomous lunar rover project exploring navigation, mapping and sensor fusion in constrained environments.
 
