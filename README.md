@@ -1,13 +1,9 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Darshan Mistari — AI, Cloud, DevOps and Robotics" />
-</p>
-
 <h1 align="center">Darshan Mistari</h1>
 
 <p align="center">
   <strong>AI · Cloud · DevOps · Robotics</strong>
   <br />
-  Engineering intelligent systems — from models and infrastructure to autonomous robots.
+  Engineering intelligent systems — from models and infrastructure to autonomous systems.
 </p>
 
 <p align="center">
@@ -47,7 +43,7 @@ An autonomous lunar rover project exploring navigation, mapping and sensor fusio
 ### Tech
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,docker,kubernetes,linux,aws,githubactions,ros,opencv, cmake,postgres" alt="Technology stack" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,docker,kubernetes,linux,aws,githubactions,ros,opencv,cmake,postgres" alt="Technology stack" />
 </p>
 
 ---
